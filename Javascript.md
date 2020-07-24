@@ -10,11 +10,54 @@
 
 ## 00 Инструментарий
 
-Необходимые инструменты | Настройка окружения | Техника безопасности | Ускорители
-
-<table>
-<tr><td>aaa</td><td>bbb</td></tr>
-</table>
+    <table>
+    	<thead>
+    		<tr>
+    			<th>N</th>
+    			<th>Необходимые инструменты</th>
+    			<th>Настройка окружения</th>
+    			<th>Техника безопасности</th>
+    			<th>Ускорители</th>
+    		</tr>
+    	</thead>
+    	<tbody>
+    		<tr>
+    			<th></th>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    		</tr>
+    		<tr>
+    			<th></th>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    		</tr>
+    		<tr>
+    			<th></th>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    		</tr>
+    		<tr>
+    			<th></th>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    		</tr>
+    		<tr>
+    			<th></th>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    			<td></td>
+    		</tr>
+    	</tbody>
+    </table>
 
 ## I Базис
 
